@@ -1,1 +1,56 @@
-[]
+[
+  {
+    "url": "https://simtel.ro/cariere/inginer-proiectare-civila-mecanica-ofertare",
+    "title": "Inginer Proiectare Civila / Mecanica – Ofertare",
+    "company": "SIMTEL GRUP SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.535Z",
+    "status": "scraped",
+    "tags": [
+      "fundatii",
+      "dimensionare"
+    ],
+    "matchPercentage": 85,
+    "reason": "Proiectare civila la nivel de oferta cu fundatii, dimensionare structurala, plan de situatie si documentatie tehnica, fara cerinta de senior."
+  },
+  {
+    "url": "https://saidel.ro/cariere/inginer-proiectare-geotehnica-si-sau-structuri",
+    "title": "Inginer proiectare geotehnică și/sau structuri",
+    "company": "SAIDEL ENGINEERING S.A.",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.507Z",
+    "status": "scraped",
+    "tags": [
+      "fundatii",
+      "stabilitate"
+    ],
+    "matchPercentage": 80,
+    "reason": "Proiectare de fundatii si structuri cu calcule de rezistenta si stabilitate, experienta in proiectare fiind doar avantaj."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3456438",
+    "title": "DESENATOR TEHNIC",
+    "company": "ARHIMAR SERV SRL",
+    "location": [
+      "Baia Mare",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T07:37:12.915Z",
+    "status": "scraped",
+    "tags": [
+      "AutoCAD",
+      "documentație tehnică"
+    ],
+    "matchPercentage": 70,
+    "reason": "Poziție de desenator tehnic cu sub 3 ani experiență, care folosește direct desenarea și documentația tehnică."
+  }
+]
