@@ -11,62 +11,64 @@
     "date": "2026-12-03T17:59:32.065Z",
     "status": "scraped",
     "tags": [
-      "proiectare arhitecturala"
+      "proiectare arhitecturala",
+      "randari arhitectura"
     ],
-    "matchPercentage": 72,
-    "reason": "Rol de arhitect centrat pe creativitate și proiectare arhitecturală, cu nivel nespecificat potrivit unui absolvent."
+    "matchPercentage": 85,
+    "reason": "Rol de arhitect care foloseste direct proiectarea arhitecturala si creativitatea, potrivit pentru absolvent/student la anii mari."
   },
   {
-    "url": "https://www.targuldecariere.ro/companii/ago-proiect-engineering",
-    "title": "Ago Proiect Engineering - Târgul de Cariere",
-    "company": "TARGULDECARIERE S.R.L.",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:31.979Z",
-    "status": "scraped",
-    "tags": [
-      "proiectare",
-      "eficienta energetica"
-    ],
-    "matchPercentage": 70,
-    "reason": "Echipă de proiectanți ingineri tineri pe eficiență energetică și soluții sustenabile, potrivit nivelului de entry/junior și parțial relevant."
-  },
-  {
-    "url": "https://cariere.carmistin.ro/jobs/asistent-project-manager-constructii-industriale-bucuresti",
-    "title": "Asistent Project Manager – Construcții industriale",
-    "company": "CARMISTIN AGRI S.R.L.",
+    "url": "https://www.erbasu.ro/job/bim-coordinator-integrare-si-implementare-bim",
+    "title": "BIM COORDINATOR – INTEGRARE SI IMPLEMENTARE BIM - Construcții Erbașu",
+    "company": "ERBAŞU CIVIL CONSTRUCT S.A.",
     "location": [
       "București",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-03T17:59:32.016Z",
+    "date": "2026-12-03T17:59:32.075Z",
     "status": "scraped",
     "tags": [
-      "documentatii autorizatie",
-      "PUZ"
+      "modelare BIM",
+      "Revit"
     ],
-    "matchPercentage": 65,
-    "reason": "Asistent manager proiect construcții implică avize, CU/AC, PUZ și tema de proiectare, competențe direct relevante la nivel de început."
+    "matchPercentage": 68,
+    "reason": "Rol BIM care folosește modelarea Revit/ArchiCAD, potrivit parțial ca nivel coordinator."
   },
   {
-    "url": "https://www.neotrust.ro/cariere/consultant-fonduri-europene-junior",
-    "title": "Consultant Fonduri Europene Junior",
-    "company": "NEOTRUST LAND S.R.L.",
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/UGD5eq04pv",
+    "title": "Inginer Proiectare Constructii",
+    "company": "ELECTROGRUP SA",
     "location": [
-      "România"
+      "Cluj-Napoca",
+      "Romania"
     ],
     "salary": null,
-    "date": "2026-12-03T17:59:32.063Z",
+    "date": "2026-12-04T14:30:16Z",
     "status": "scraped",
     "tags": [
-      "documentatie finantari",
-      "licitatii"
+      "structuri",
+      "fundatii"
     ],
-    "matchPercentage": 62,
-    "reason": "Consultant fonduri europene junior folosește competența de întocmire a documentației pentru finanțări, la nivel potrivit."
+    "matchPercentage": 65,
+    "reason": "Proiectarea fundatiilor si structurilor foloseste competente de dimensionare, rezistenta si documentatii tehnice, dar rolul este de inginerie structurala, nu de arhitectura."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/7LMwg2NYRW",
+    "title": "Inginer Proiectare Constructii",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Bucuresti",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-04T14:30:16Z",
+    "status": "scraped",
+    "tags": [
+      "structuri",
+      "fundatii"
+    ],
+    "matchPercentage": 65,
+    "reason": "Proiectarea fundatiilor si structurilor foloseste competente de dimensionare, rezistenta si documentatii tehnice, dar rolul este de inginerie structurala, nu de arhitectura."
   }
 ]
