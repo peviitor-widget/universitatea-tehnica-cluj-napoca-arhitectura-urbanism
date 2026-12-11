@@ -1,1 +1,56 @@
-[]
+[
+  {
+    "url": "https://www.jobrapid.ro/locuri-de-munca/desenator-tehnic-in-alba-iulia-1738927.html",
+    "title": "Desenator Tehnic",
+    "company": "RAPEL SRL",
+    "location": [
+      "Alba Iulia",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-10T21:56:39.413Z",
+    "status": "scraped",
+    "tags": [
+      "AutoCAD",
+      "reprezentari 3D"
+    ],
+    "matchPercentage": 78,
+    "reason": "Desenator tehnic intr-un birou de arhitectura, entry-level, foloseste direct competentele CAD si reprezentare."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/7LMwg2NYRW",
+    "title": "Inginer Proiectare Constructii",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Bucuresti",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-10T22:09:54Z",
+    "status": "scraped",
+    "tags": [
+      "dimensionare structuri",
+      "structuri fundatie"
+    ],
+    "matchPercentage": 65,
+    "reason": "Proiectare structurala de fundatii si beton armat foloseste competentele de dimensionare si structuri pe fundatie, dar tine de inginerie structurala, nu de arhitectura."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/UGD5eq04pv",
+    "title": "Inginer Proiectare Constructii",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-10T22:09:54Z",
+    "status": "scraped",
+    "tags": [
+      "dimensionare structuri",
+      "structuri fundatie"
+    ],
+    "matchPercentage": 65,
+    "reason": "Proiectare structurala de fundatii si beton armat foloseste competentele de dimensionare si structuri pe fundatie, dar tine de inginerie structurala, nu de arhitectura."
+  }
+]
